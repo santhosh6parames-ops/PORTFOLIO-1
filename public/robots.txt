@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tranquil-melba-8e9fd0.netlify.app/sitemap.xml
