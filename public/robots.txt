@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tranquil-melba-8e9fd0.netlify.app/sitemap.xml
+Sitemap: https://santhosh6parames-ops.github.io/PORTFOLIO-1/sitemap.xml

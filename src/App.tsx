@@ -9,19 +9,21 @@ import {
   SiNodedotjs, SiScikitlearn, SiMysql,
 } from 'react-icons/si'
 
+const assetUrl = (path: string) => `${import.meta.env.BASE_URL}${path}`
+
 const projects = [
   {
     number: '01', title: 'LearnLens AI', type: 'PERSONALIZED LEARNING',
     description: 'Upload your notes and ask questions grounded in them. LearnLens brings the right passages back as you study, then helps you review what you’ve learned.',
     stack: ['Python', 'Streamlit', 'Gemini API', 'RAG', 'Embeddings'],
-    href: 'https://github.com/santhosh6parames-ops/LearnLens', image: '/images/projects/learnlens-rag.png', mark: 'L', tone: 'orange',
+    href: 'https://github.com/santhosh6parames-ops/LearnLens', image: assetUrl('images/projects/learnlens-rag.png'), mark: 'L', tone: 'orange',
     specs: ['Top 4 passages per response', '120-chunk index limit'],
   },
   {
     number: '02', title: 'Intelligent Timetable', type: 'ACADEMIC SCHEDULING',
     description: 'Building a school timetable means balancing classes, people, and available time. This app helps organize schedules around the requirements schools set.',
     stack: ['React', 'TypeScript', 'Optimization', 'Scheduling'],
-    href: 'https://github.com/santhosh6parames-ops/SCHOOL-timetable-management', image: '/images/projects/ai-timetable.png', mark: 'T', tone: 'blue',
+    href: 'https://github.com/santhosh6parames-ops/SCHOOL-timetable-management', image: assetUrl('images/projects/ai-timetable.png'), mark: 'T', tone: 'blue',
   },
   {
     number: '03', title: 'Hand Gesture Drawing', type: 'COMPUTER VISION',
@@ -130,7 +132,7 @@ function App() {
           </div>
         </motion.div>
         <motion.figure className="department-feature" variants={reveal} initial="hidden" whileInView="show" viewport={{ once: true, amount: 0.2 }}>
-          <img src="/images/santhosh-department.png" alt="Santhosh standing outside the AI and ML department at Kongu Engineering College" loading="lazy" />
+          <img src={assetUrl('images/santhosh-department.png')} alt="Santhosh standing outside the AI and ML department at Kongu Engineering College" loading="lazy" />
           <figcaption><span>AT KONGU ENGINEERING COLLEGE</span><strong>Building the brains behind tomorrow’s software.</strong></figcaption>
         </motion.figure>
         <div className="expertise">
@@ -176,7 +178,7 @@ function App() {
       <section className="recognition section-wrap">
         <div className="recognition-heading"><div className="section-label"><span>04</span> BEYOND THE BUILD</div><h2>Milestones &amp;<br /><em>moments.</em></h2></div>
         <div className="achievement-list">{achievements.map(([year, title, detail]) => <div className="achievement" key={title + year}><span>{year}</span><strong>{title}</strong><p>{detail}</p></div>)}
-          <figure className="sports-highlight"><img src="/images/santhosh-trophy.png" alt="Santhosh receiving a sports trophy" loading="lazy" /><figcaption><span>SPORTS MOMENT</span><strong>State-level cricket</strong><p>Runner-up in 2025 and 2026</p></figcaption></figure>
+          <figure className="sports-highlight"><img src={assetUrl('images/santhosh-trophy.png')} alt="Santhosh receiving a sports trophy" loading="lazy" /><figcaption><span>SPORTS MOMENT</span><strong>State-level cricket</strong><p>Runner-up in 2025 and 2026</p></figcaption></figure>
         </div>
       </section>
 
